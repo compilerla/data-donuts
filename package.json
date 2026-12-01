@@ -8,7 +8,7 @@
   "private": true,
   "devDependencies": {
     "@11ty/eleventy": "^3.1.8",
-    "@shopify/prettier-plugin-liquid": "^1.11.3",
+    "@shopify/prettier-plugin-liquid": "^1.11.6",
     "prettier": "^3.10.1"
   },
   "scripts": {
